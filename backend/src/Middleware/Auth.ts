@@ -1,25 +1,23 @@
 import jwt from "jsonwebtoken";
-
-export const generateAccessToken = (user) => {
+import { Prisma } from "../prisma/browser";
+export const generateAccessToken = (user: Prisma.UserModel) => {
   return jwt.sign({
     id: user.id,
     email: user.email,
-    role: user.role,
-    username: user.username
+    name: user.name,
   },
     process.env.ACCESS_TOKEN_SECRET as string, {
     expiresIn: '5m',
   })
 };
 
-export const generateRefreshToken = (user) => {
+export const generateRefreshToken = (user: Prisma.UserModel) => {
   return jwt.sign({
     id: user.id,
     email: user.email,
-    role: user.role,
-    username: user.username
+    name: user.name
   },
-    process.env.REFRESH_TOKEN_SECRET as string, {
+    process.env.REFRESH_TOKEN_SECRETE as string, {
     expiresIn: '7d',
   });
 };
