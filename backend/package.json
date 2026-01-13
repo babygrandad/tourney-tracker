@@ -1,0 +1,52 @@
+{
+  "name": "backend",
+  "private": true,
+  "version": "0.0.0",
+  "packageManager": "yarn@4.9.1",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "jest --detectOpenHandles",
+    "migrate": "prisma migrate dev",
+    "migrate:reset": "prisma migrate reset",
+    "migrate:deploy": "prisma migrate deploy",
+    "migrate:status": "prisma migrate status",
+    "migrate:resolve": "prisma migrate resolve",
+    "migrate:resolve:pending": "prisma migrate resolve --applied",
+    "migrate:resolve:applied": "prisma migrate resolve --rolled-back",
+    "migrate:resolve:rolled-back": "prisma migrate resolve --rolled-back",
+    "migrate:resolve:all": "prisma migrate resolve --all",
+    "migrate:resolve:all:applied": "prisma migrate resolve --all --applied",
+    "migrate:resolve:all:rolled-back": "prisma migrate resolve --all --rolled-back",
+    "dev": "nodemon src/server.ts",
+    "start": "node dist/server.js",
+    "build": "tsc",
+    "lint": "eslint . --ext .ts",
+    "lint:fix": "eslint . --ext .ts --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@prisma/adapter-mssql": "^7.2.0",
+    "@prisma/adapter-pg": "^7.2.0",
+    "@prisma/client": "^7.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.16.3",
+    "tsx": "^4.21.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9",
+    "@types/mssql": "^9.1.8",
+    "@types/node": "^25.0.7",
+    "@types/pg": "^8.16.0",
+    "nodemon": "^3.1.11",
+    "prisma": "^7.2.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",                /* Modern JavaScript version */
+    "module": "ESNext",                /* Module code generation */
+    "moduleResolution": "node",        /* How modules are resolved */
+    "lib": ["ES2022"],                 /* Library features available */
+    "outDir": "./dist",                /* Where compiled JS goes */
+    "rootDir": "./src",                /* Where your TS files live */
+    "strict": true,                    /* Enable all strict type-checking */
+    "esModuleInterop": true,           /* Fixes 'import' issues with Express */
+    "skipLibCheck": true,              /* Faster build times */
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,         /* Allows importing .json files */
+    "sourceMap": true                  /* Helps with debugging */
+  },
+  "include": ["src/**/*"],             /* Only compile code in src */
+  "exclude": ["node_modules"]          /* Don't touch dependencies */
+}
