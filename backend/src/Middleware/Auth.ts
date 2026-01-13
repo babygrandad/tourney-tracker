@@ -1,5 +1,6 @@
 import jwt from "jsonwebtoken";
 import { Prisma } from "../prisma/browser";
+
 export const generateAccessToken = (user: Prisma.UserModel) => {
   return jwt.sign({
     id: user.id,
