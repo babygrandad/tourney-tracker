@@ -27,6 +27,7 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
+    "@prisma/adapter-better-sqlite3": "^7.2.0",
     "@prisma/adapter-mssql": "^7.2.0",
     "@prisma/adapter-pg": "^7.2.0",
     "@prisma/client": "^7.2.0",
@@ -38,6 +39,7 @@
     "tsx": "^4.21.0"
   },
   "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
     "@types/cors": "^2",
     "@types/express": "^5.0.6",
     "@types/jsonwebtoken": "^9",
