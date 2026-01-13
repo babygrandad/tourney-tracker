@@ -18,7 +18,7 @@ export const generateRefreshToken = (user: Prisma.UserModel) => {
     email: user.email,
     name: user.name
   },
-    process.env.REFRESH_TOKEN_SECRETE as string, {
+    process.env.REFRESH_TOKEN_SECRET as string, {
     expiresIn: '7d',
   });
 };
